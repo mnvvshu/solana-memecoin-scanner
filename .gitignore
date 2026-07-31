@@ -1,0 +1,20 @@
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables (MUST be kept private)
+.env
+
+# Logs
+*.log
+logs/
+
+# Local/IDE settings
+.idea/
+.vscode/
+
+# Temporary / Scratch test outputs
+scratch/
+scratch_scan_results.json
+test_*.py.log

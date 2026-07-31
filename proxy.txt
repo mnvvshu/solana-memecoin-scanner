@@ -1,0 +1,13 @@
+# 🌐 PROXY CONFIGURATION FILE
+# Add your proxies below, one per line.
+#
+# Supported formats:
+# 1. With authentication (IP:PORT:USERNAME:PASSWORD):
+#    192.168.1.100:8080:myuser:mypassword
+#
+# 2. Without authentication (IP:PORT):
+#    192.168.1.101:3128
+#
+# Examples:
+# 154.219.235.200:64234:BrdhV1S43:1ELFp23cD
+# 23.230.153.166:64816
